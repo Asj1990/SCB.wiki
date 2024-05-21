@@ -1,2 +1,2 @@
-# samole home page 
+# sample home page 
 General information
